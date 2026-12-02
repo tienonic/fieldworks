@@ -1,0 +1,9 @@
+purchase_date,merchant,store_location,line_item_code,receipt_description,quantity,unit_price,line_total,project_classification,identity_status,notes
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",085041809,Scotch Blue,1,8.99,8.99,Green Grid project purchase,brand_only,"Exact product name not printed on receipt"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",002026489,Brightroom,1,15.00,15.00,Green Grid project purchase,brand_only,"Exact product name not printed on receipt"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",002025395,Brightroom,1,20.00,20.00,Green Grid project purchase,brand_only,"Exact product name not printed on receipt"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",002020873,Brightroom,2,1.25,2.50,Green Grid project purchase,brand_only,"Receipt shows 2 @ $1.25 each"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",085150196,up & up,1,2.99,2.99,Green Grid project purchase,brand_only,"Exact product name not printed on receipt"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",RECEIPT_TOTAL,Subtotal,,,49.48,Green Grid project purchase,verified,"Tax $4.58; total $54.06"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",RECEIPT_TOTAL,Tax,,,4.58,Green Grid project purchase,verified,"California sales tax shown as 9.25%"
+2026-09-23,Target,"4601 2nd St, Davis, CA 95618-9446",RECEIPT_TOTAL,Total,,,54.06,Green Grid project purchase,verified,"Payment and survey credentials intentionally excluded from public project index"
